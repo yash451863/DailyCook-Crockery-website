@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyCook - Premium Kitchenware & Appliances</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+  <div class="loading">
+    <div class="loading-spinner"></div>
+  </div>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+           <li class="dropdown">
+  <a href="shop.html">Shop</a>
+
+  <div class="submenu mega-menu">
+    <div class="mega-column">
+      <h3>Bestseller</h3>
+      <a href="#">4 Slice toaster</a>
+      <a href="#">Air fryer</a>
+      <a href="#">Automatic toaster</a>
+      <a href="#">Covered casserole</a>
+      <a href="#">Food processor</a>
+      <a href="#">Speed blender</a>
+    </div>
+
+    <div class="mega-column">
+        <h3>Feature product</h3>
+      <a href="#">Artisan stand mixer</a>
+      <a href="#">Bowl stand mixer</a>
+      <a href="#">Electric kettle</a>
+      <a href="#">Slice toaster</a>
+      <a href="#">Speed hand mixer</a>
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-18.jpg?v=1723095137" class="imghover" width="180"></a>
+      <p>Precision in every flavor</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-17.jpg?v=1723095102" class="imghover" width="180"></a>
+      <p>Excellence in every dish</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+  </div>
+</li>
+
+            <li><a href="Collection.html">Collection</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="dropdown">
+              <a href="#">Pages</a>
+              <div class="submenu simple-menu">
+                <a href="about.html">About us</a>
+                <a href="contact.html">Contact us</a>
+                <a href="#">Faqs</a>
+                <a href="#">Return policy</a>
+                <a href="#">Privacy policy</a>
+                <a href="#">Payment policy</a>
+                <a href="#">Terms & condition</a>
+              </div>
+            </li>
+            
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+        <div class="search-cart">
+          <input type="text" class="search-box" placeholder="Search products...">
+          <div class="cart-icon" onclick="window.location.href='cart.html'">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" style="background-image: url('https://creative-ishi.myshopify.com/cdn/shop/files/1_1_1.png?v=1681212180'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text" style="text-align: left;">
+          <h1>Premium Kitchenware & Appliances</h1>
+          <p>Discover high-quality cookware, appliances, and utensils for your modern kitchen</p>
+          <a href="shop.html" class="btn">Shop Now <span class="circle">›</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- deals -->
+   <section class="deal-section">
+  <h1 class="deal">Hottest deal</h1>
+
+  <div class="deal-container">
+
+    <div class="deal-card">
+     <a href="shop.html"><div class="overlay">SHOP NOW ↗</div></a>
+      <h3>BUY 1, GET 2 FREE</h3>
+      <p>Buy more save 50%</p>
+    </div>
+
+    <div class="deal-card">
+      <a href="shop.html"><div class="overlay">SHOP NOW ↗</div></a>
+      <h3>HURRY UP!</h3>
+      <p>Winter sale kitchen</p>
+    </div>
+
+    <div class="deal-card">
+      <a href="shop.html"><div class="overlay">SHOP NOW ↗</div></a>
+      <h3>MINIMUM 40% OFF</h3>
+      <p>Trending products</p>
+    </div>
+
+    <div class="deal-card">
+      <a href="shop.html"><div class="overlay">SHOP NOW ↗</div></a>
+      <h3>STARTING $40</h3> 
+      <p>Kitchen & more</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- marquee -->
+<div class="top-marquee">
+  <div class="marquee-content">
+    <span>ENJOY THE BEST RATES!</span>
+    <span>❁</span>
+    <span>HURRY BEFORE STOCK RUNS OUT!</span>
+    <span>❁</span>
+    <span>FILL YOUR APPLIANCES WITH AMAZING DEALS.</span>
+    <span>❁</span>
+    <span>LOWER PRICES. HIGHER QUALITY.</span>
+    <span>❁</span>
+
+    <!-- repeat for smooth loop -->
+    <span>ENJOY THE BEST RATES!</span>
+      <span>❁</span>
+    <span>* HURRY BEFORE STOCK RUNS OUT!</span>
+      <span>❁</span>
+    <span>FILL YOUR APPLIANCES WITH AMAZING DEALS.</span>
+      <span>❁</span>
+    <span>LOWER PRICES. HIGHER QUALITY.</span>
+
+  </div>
+</div>
+
+
+  <!-- Featured Categories -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Categories</h2>
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="card-image"><img src="images/Cookware.jpg" alt="Cookware" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Cookware</h3>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="card-image"><img src="images/Appliances.jpg" alt="Appliances" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Appliances</h3>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="card-image"><img src="images/Utensils.jpg" alt="Utensils" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Utensils</h3>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="card-image"><img src="images/storage.jpg" alt="Food Storage & Containers" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Food Storage & Containers</h3>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="card-image"><img src="images/serve.jpg" alt="Serveware & Table Accessories" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Serveware & Table Accessories</h3>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="card-image"><img src="images/Dinnerware.jpg" alt="Dinnerware" height="250px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Dinnerware</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- boxes -->
+   
+  <!-- Featured Products -->
+  <section class="section" style="background: #faf7f2;">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="card-image"><img src="images/Frying Pan.jpg" alt="Frying Pan" height="300px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Non-Stick Frying Pan</h3>
+            <div class="card-price">₹1,299</div>
+            <div class="rating">★★★★★ (4.8)</div>
+            <button class="btn" style="width: 100%; margin-top: 1rem;" onclick="addToCart({id:1,name:'Non-Stick Frying Pan',price:1299})">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-image"><img src="images/Electric Kettle.jpg" alt="Electric Kettle" height="300px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Electric Kettle</h3>
+            <div class="card-price">₹1,899</div>
+            <div class="rating">★★★★☆ (4.6)</div>
+            <button class="btn" style="width: 100%; margin-top: 1rem;" onclick="addToCart({id:2,name:'Electric Kettle',price:1899})">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-image"><img src="images/Stainless Steel Set.jpg" alt="Stainless Steel Set" height="300px" width="400px"></div>
+          <div class="card-content">
+            <h3 class="card-title">Stainless Steel Set</h3>
+            <div class="card-price">₹2,499</div>
+            <div class="rating">★★★★★ (4.9)</div>
+            <button class="btn" style="width: 100%; margin-top: 1rem;" onclick="addToCart({id:3,name:'Stainless Steel Set',price:2499})">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- new -->
+  <div class="offer-section">
+  
+  <div class="offer-image">
+    <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/files/Untitled-8.jpg?v=1723023854&width=905" alt="Mixer">
+    <!-- <div class="price-tag">ONLY $260</div> -->
+  </div>
+
+  <div class="offer-content">
+    <p class="small-text">Weekly special deals!</p>
+    <h1>Get up to 25% off on kitchen appliances</h1>
+
+    <div class="countdown">
+      <div class="box"><span id="days">-00</span><p>Dys</p></div>
+      <div class="box"><span id="hours">-00</span><p>Hrs</p></div>
+      <div class="box"><span id="minutes">-00</span><p>Min</p></div>
+      <div class="box"><span id="seconds">-00</span><p>Sec</p></div>
+    </div>
+
+    <a href="shop.html"><button>SHOP NOW</button></a>
+  </div>
+
+</div>
+
+
+
+<!-- t&c -->
+<section class="features">
+  <hr color="black">
+
+  <div class="feature">
+    <div class="icon">⚙</div>
+    <div>
+      <h4>Free service</h4>
+      <p>Life-long free service</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="icon">🚚</div>
+    <div>
+      <h4>Fast delivery</h4>
+      <p>Orders from all item</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="icon">↻</div>
+    <div>
+      <h4>Money back</h4>
+      <p>All item replacement</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="icon">💳</div>
+    <div>
+      <h4>Secure payment</h4>
+      <p>Easy EMI options</p>
+    </div>
+  </div>
+<hr color="black">
+</section>
+
+
+
+  <!-- Testimonials -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"DailyCook transformed my kitchen — the non-stick pan is fantastic and cooks evenly every time."</p>
+          <div class="stars" aria-label="Rating: 5 out of 5">
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+          </div>
+          <div class="testimonial-author">
+            <div class="avatar">A</div>
+            <div class="author-meta"><strong>Amrita K.</strong><span> — Mumbai</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Fast delivery and excellent customer service. The electric kettle is my daily go-to."</p>
+          <div class="stars" aria-label="Rating: 4 out of 5">
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star" aria-hidden="true">★</span>
+          </div>
+          <div class="testimonial-author">
+            <div class="avatar">R</div>
+            <div class="author-meta"><strong>Raj P.</strong><span> — Delhi</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"High-quality products at great prices. The stainless set is durable and looks beautiful."</p>
+          <div class="stars" aria-label="Rating: 5 out of 5">
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+            <span class="star filled" aria-hidden="true">★</span>
+          </div>
+          <div class="testimonial-author">
+            <div class="avatar">S</div>
+            <div class="author-meta"><strong>Sana M.</strong><span> — Bengaluru</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:1.5rem;">
+        <a href="testimonials.html" class="btn">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Get 10% Off Your First Order</h2>
+      <p style="margin-bottom: 2rem; opacity: 0.9;">Subscribe to our newsletter for exclusive deals and updates</p>
+      <form class="newsletter-form">
+        <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+        <button type="submit" class="newsletter-btn">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="logo"><img src="images/logo.svg" alt="DailyCook logo"></a>
+          <p>Premium kitchenware and appliances for modern homes. Quality you can trust.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-section">
+          <h3>Customer Care</h3>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Warranty</a>
+          <a href="#">FAQ</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>📞 +91 80786 80786</p>
+          <p>📧 hello@dailycook.com</p>
+          <p>📍 Beawar, Rajasthan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="https://facebook.com" title="Facebook" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" title="Instagram" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" title="Twitter" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://linkedin.com" title="LinkedIn" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2026 DailyCook Kitchenware. Crafted for modern kitchens.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

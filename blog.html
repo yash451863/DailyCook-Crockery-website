@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - DailyCook</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading">
+    <div class="loading-spinner"></div>
+  </div>
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="shop.html">Shop</a>
+              <div class="submenu mega-menu">
+                <div class="mega-column">
+                  <h3>Bestseller</h3>
+                  <a href="#">4 Slice toaster</a>
+                  <a href="#">Automatic toaster</a>
+                  <a href="#">Covered casserole</a>
+                  <a href="#">Food processor</a>
+                  <a href="#">Speed blender</a>
+                </div>
+                <div class="mega-column">
+                  <h3>Feature product</h3>
+                  <a href="#">Artisan stand mixer</a>
+                  <a href="#">Bowl stand mixer</a>
+                  <a href="#">Electric kettle</a>
+                  <a href="#">Slice toaster</a>
+                  <a href="#">Speed hand mixer</a>
+                </div>
+                <div class="mega-column">
+                  <a href="#"><img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-18.jpg?v=1723095137" class="imghover" width="180"></a>
+                  <p>Precision in every flavor</p>
+                </div>
+                <div class="mega-column">
+                  <a href="#"><img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-17.jpg?v=1723095102" class="imghover" width="180"></a>
+                  <p>Excellence in every dish</p>
+                </div>
+              </div>
+            </li>
+            <li><a href="Collection.html">Collection</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="dropdown">
+              <a href="#">Pages</a>
+              <div class="submenu simple-menu">
+                <a href="about.html">About us</a>
+                <a href="contact.html">Contact us</a>
+                <a href="#">Faqs</a>
+                <a href="#">Return policy</a>
+                <a href="#">Privacy policy</a>
+                <a href="#">Payment policy</a>
+                <a href="#">Terms & condition</a>
+              </div>
+            </li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+        <div class="search-cart">
+          <input type="text" class="search-box" placeholder="Search products...">
+          <div class="cart-icon" onclick="window.location.href='cart.html'">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" style="background-image: url('https://creative-ishi.myshopify.com/cdn/shop/files/1_1_1.png?v=1681212180'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text" style="text-align: center;">
+          <h1>Kitchen Tips & Recipes</h1>
+          <p>Discover cooking tips, recipes, and kitchen hacks from our experts</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="section">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 300px; gap: 3rem;">
+        
+        <!-- Blog Posts -->
+        <div class="blog-posts">
+          <!-- Blog Post 1 -->
+          <article class="blog-post" style="margin-bottom: 3rem; border-bottom: 1px solid #e9ecef; padding-bottom: 3rem;">
+            <div class="blog-featured-image" style="background-image: url('https://images.unsplash.com/photo-1556910103-2186e533e234?w=800&h=400&fit=crop'); background-size: cover; background-position: center; height: 300px; border-radius: 12px; margin-bottom: 1.5rem;"></div>
+            <div class="blog-meta" style="display: flex; gap: 1.5rem; margin-bottom: 1rem; color: #666; font-size: 0.9rem;">
+              <span>📅 February 20, 2026</span>
+              <span>✍️ Sarah Chef</span>
+              <span>🏷️ Cooking Tips</span>
+            </div>
+            <h2 class="blog-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"><a href="#" style="text-decoration: none; color: var(--primary);">Mastering the Non-Stick Pan: 5 Essential Tips</a></h2>
+            <p class="blog-excerpt" style="font-size: 1rem; color: #666; line-height: 1.6; margin-bottom: 1rem;">Learn how to properly care for and use non-stick cookware to maximize its lifespan. We cover seasoning, cleaning, and cooking temperature best practices that will transform your cooking experience.</p>
+            <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+          </article>
+
+          <!-- Blog Post 2 -->
+          <article class="blog-post" style="margin-bottom: 3rem; border-bottom: 1px solid #e9ecef; padding-bottom: 3rem;">
+            <div class="blog-featured-image" style="background-image: url('https://images.unsplash.com/photo-1600835434163-6c0ee4e58363?w=800&h=400&fit=crop'); background-size: cover; background-position: center; height: 300px; border-radius: 12px; margin-bottom: 1.5rem;"></div>
+            <div class="blog-meta" style="display: flex; gap: 1.5rem; margin-bottom: 1rem; color: #666; font-size: 0.9rem;">
+              <span>📅 February 18, 2026</span>
+              <span>✍️ Chef Marcus</span>
+              <span>🏷️ Recipes</span>
+            </div>
+            <h2 class="blog-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"><a href="#" style="text-decoration: none; color: var(--primary);">Quick & Easy One-Pan Dinners</a></h2>
+            <p class="blog-excerpt" style="font-size: 1rem; color: #666; line-height: 1.6; margin-bottom: 1rem;">Discover 10 delicious one-pan dinner recipes that save you time on cooking and cleanup. From vegetarian options to protein-packed meals, there's something for everyone in this collection.</p>
+            <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+          </article>
+
+          <!-- Blog Post 3 -->
+          <article class="blog-post" style="margin-bottom: 3rem; border-bottom: 1px solid #e9ecef; padding-bottom: 3rem;">
+            <div class="blog-featured-image" style="background-image: url('https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800&h=400&fit=crop'); background-size: cover; background-position: center; height: 300px; border-radius: 12px; margin-bottom: 1.5rem;"></div>
+            <div class="blog-meta" style="display: flex; gap: 1.5rem; margin-bottom: 1rem; color: #666; font-size: 0.9rem;">
+              <span>📅 February 15, 2026</span>
+              <span>✍️ Emma Kitchen</span>
+              <span>🏷️ Kitchen Gadgets</span>
+            </div>
+            <h2 class="blog-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"><a href="#" style="text-decoration: none; color: var(--primary);">Why Every Kitchen Needs a Quality Blender</a></h2>
+            <p class="blog-excerpt" style="font-size: 1rem; color: #666; line-height: 1.6; margin-bottom: 1rem;">Explore the versatility of a high-powered blender beyond smoothies. From soups to nut butters, we showcase 15 creative ways to use your blender and why investing in quality matters.</p>
+            <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+          </article>
+
+          <!-- Blog Post 4 -->
+          <article class="blog-post" style="margin-bottom: 3rem; border-bottom: 1px solid #e9ecef; padding-bottom: 3rem;">
+            <div class="blog-featured-image" style="background-image: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=400&fit=crop'); background-size: cover; background-position: center; height: 300px; border-radius: 12px; margin-bottom: 1.5rem;"></div>
+            <div class="blog-meta" style="display: flex; gap: 1.5rem; margin-bottom: 1rem; color: #666; font-size: 0.9rem;">
+              <span>📅 February 12, 2026</span>
+              <span>✍️ David Cookware</span>
+              <span>🏷️ Cooking Tips</span>
+            </div>
+            <h2 class="blog-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"><a href="#" style="text-decoration: none; color: var(--primary);">Cast Iron vs Stainless Steel: Which Should You Choose?</a></h2>
+            <p class="blog-excerpt" style="font-size: 1rem; color: #666; line-height: 1.6; margin-bottom: 1rem;">A comprehensive comparison of cast iron and stainless steel cookware. Understand the pros, cons, and best use cases for each type to help you make informed decisions for your kitchen.</p>
+            <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+          </article>
+
+          <!-- Blog Post 5 -->
+          <article class="blog-post">
+            <div class="blog-featured-image" style="background-image: url('https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&h=400&fit=crop'); background-size: cover; background-position: center; height: 300px; border-radius: 12px; margin-bottom: 1.5rem;"></div>
+            <div class="blog-meta" style="display: flex; gap: 1.5rem; margin-bottom: 1rem; color: #666; font-size: 0.9rem;">
+              <span>📅 February 10, 2026</span>
+              <span>✍️ Lisa Recipes</span>
+              <span>🏷️ Recipes</span>
+            </div>
+            <h2 class="blog-title" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"><a href="#" style="text-decoration: none; color: var(--primary);">Healthy Meal Prep Ideas for the Week</a></h2>
+            <p class="blog-excerpt" style="font-size: 1rem; color: #666; line-height: 1.6; margin-bottom: 1rem;">Master the art of meal prep with our step-by-step guide. Learn how to plan, prepare, and store healthy meals that will keep you on track throughout the week.</p>
+            <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+          </article>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="blog-sidebar">
+          <!-- Search Widget -->
+          <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 1rem; color: var(--primary); font-size: 1.1rem;">Search Blog</h3>
+            <input type="text" placeholder="Search articles..." style="width: 100%; padding: 0.75rem; border: 2px solid #e9ecef; border-radius: 8px; font-size: 0.9rem;">
+          </div>
+
+          <!-- Categories Widget -->
+          <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 1rem; color: var(--primary); font-size: 1.1rem;">Categories</h3>
+            <ul style="list-style: none; padding: 0;">
+              <li style="padding: 0.5rem 0;"><a href="#" style="color: var(--text); text-decoration: none; font-weight: 500;">🍳 Cooking Tips (8)</a></li>
+              <li style="padding: 0.5rem 0;"><a href="#" style="color: var(--text); text-decoration: none; font-weight: 500;">📖 Recipes (12)</a></li>
+              <li style="padding: 0.5rem 0;"><a href="#" style="color: var(--text); text-decoration: none; font-weight: 500;">🔧 Kitchen Gadgets (6)</a></li>
+              <li style="padding: 0.5rem 0;"><a href="#" style="color: var(--text); text-decoration: none; font-weight: 500;">🥗 Healthy Eating (5)</a></li>
+              <li style="padding: 0.5rem 0;"><a href="#" style="color: var(--text); text-decoration: none; font-weight: 500;">✨ Product Reviews (4)</a></li>
+            </ul>
+          </div>
+
+          <!-- Recent Posts Widget -->
+          <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 1rem; color: var(--primary); font-size: 1.1rem;">Recent Posts</h3>
+            <ul style="list-style: none; padding: 0;">
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid #e9ecef;">
+                <a href="#" style="color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem;">Mastering the Non-Stick Pan</a>
+              </li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid #e9ecef;">
+                <a href="#" style="color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem;">Quick & Easy One-Pan Dinners</a>
+              </li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid #e9ecef;">
+                <a href="#" style="color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem;">Why Every Kitchen Needs a Quality Blender</a>
+              </li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid #e9ecef;">
+                <a href="#" style="color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem;">Cast Iron vs Stainless Steel</a>
+              </li>
+              <li style="padding: 0.75rem 0;">
+                <a href="#" style="color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem;">Healthy Meal Prep Ideas</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Widget -->
+          <div style="background: linear-gradient(135deg, var(--accent), #d4956f); color: white; padding: 1.5rem; border-radius: 12px;">
+            <h3 style="margin-bottom: 1rem; color: white; font-size: 1.1rem;">Subscribe</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1rem;">Get new recipes and tips every week!</p>
+            <input type="email" placeholder="Your email" style="width: 100%; padding: 0.75rem; border: none; border-radius: 6px; margin-bottom: 0.75rem; font-size: 0.9rem;">
+            <button style="width: 100%; padding: 0.75rem; background: var(--primary); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600;">Subscribe</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+          <p>Premium kitchenware and appliances for modern homes. Quality you can trust.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-section">
+          <h3>Customer Care</h3>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Warranty</a>
+          <a href="#">FAQ</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>📞 +91 80786 80786</p>
+          <p>📧 hello@dailycook.com</p>
+          <p>📍 Beawar, Rajasthan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="https://facebook.com" title="Facebook" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" title="Instagram" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" title="Twitter" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://linkedin.com" title="LinkedIn" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2026 DailyCook. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

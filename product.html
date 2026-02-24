@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - DailyCook</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+           <li class="dropdown">
+  <a href="shop.html">Shop</a>
+
+  <div class="submenu mega-menu">
+    <div class="mega-column">
+      <h3>Bestseller</h3>
+      <a href="#"><p>4 Slice toaster</p></a>
+      <a href="#"><p>Air fryer</p></a>
+      <a href="#"><p>Automatic toaster</p></a>
+     <a href="#"> <p>Covered casserole</p></a>
+      <a href="#"><p>Food processor</p></a>
+      <a href="#"><p>Speed blender</p></a>
+    </div>
+
+    <div class="mega-column">
+        <h3>Feature product</h3>
+      <a href="#"><p>Artisan stand mixer</p></a>
+      <a href="#"><p>Bowl stand mixer</p></a>
+      <a href="#"><p>Electric kettle</p></a>
+      <a href="#"><p>Slice toaster</p></a>
+      <a href="#"><p>Speed hand mixer</p></a>
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-18.jpg?v=1723095137" class="imghover" width="180"></a>
+      <p>Precision in every flavor</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-17.jpg?v=1723095102" class="imghover" width="180"></a>
+      <p>Excellence in every dish</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+  </div>
+</li>
+            <li><a href="Collection.html">Collection</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="dropdown">
+              <a href="#">Pages</a>
+              <div class="submenu simple-menu">
+                <a href="about.html">About us</a>
+                <a href="contact.html">Contact us</a>
+                <a href="#">Faqs</a>
+                <a href="#">Return policy</a>
+                <a href="#">Privacy policy</a>
+                <a href="#">Payment policy</a>
+                <a href="#">Terms & condition</a>
+              </div>
+            </li>
+            
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+        <div class="search-cart">
+          <input type="text" class="search-box" placeholder="Search products...">
+          <div class="cart-icon" onclick="window.location.href='cart.html'">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+   
+  <!-- Product Details -->
+  <section class="section">
+    <div class="container">
+      <div class="product-details" id="productContainer">
+        <!-- Product loaded by JavaScript -->
+      </div>
+
+      <!-- Product Description -->
+      <div style="margin-top: 5rem;" id="productDescriptionContainer">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+          <p>Premium kitchenware and appliances for modern homes. Quality you can trust.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-section">
+          <h3>Customer Care</h3>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Warranty</a>
+          <a href="#">FAQ</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>📞 +91 80786 80786</p>
+          <p>📧 hello@dailycook.com</p>
+          <p>📍 Beawar, Rajasthan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="https://facebook.com" title="Facebook" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" title="Instagram" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" title="Twitter" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://linkedin.com" title="LinkedIn" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2026 DailyCook. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Product database with details
+    const productDatabase = {
+      1: { id: 1, name: 'Non-Stick Frying Pan', price: 1299, category: 'cookware', image: 'images/Frying Pan.jpg', rating: 4.8, reviews: 247, description: 'Premium non-stick coating for healthy cooking. PFOA-free, dishwasher safe, oven-safe up to 260°C. Perfect for everyday cooking.', colors: ['Black', 'Red', 'Silver'], features: ['Premium non-stick coating', 'Thick aluminum base for even heating', 'Ergonomic bakelite handle', 'Induction & gas compatible', 'Lifetime warranty'], specs: { size: '28cm diameter', weight: '1.2kg', material: 'Aluminum + Non-stick', capacity: '2.5L', origin: 'India' } },
+      2: { id: 2, name: 'Electric Kettle', price: 1899, category: 'appliances', image: 'images/Electric Kettle.jpg', rating: 4.6, reviews: 189, description: 'Fast boiling stainless steel kettle with automatic shut-off. 1.8L capacity, 1500W power. Perfect for tea, coffee, and more.', colors: ['Silver', 'Black', 'Gold'], features: ['Fast boiling technology', 'Auto shut-off function', 'Cool-touch handle', 'Stainless steel body', '1-year warranty'], specs: { capacity: '1.8L', power: '1500W', material: 'Stainless Steel', boilTime: '7 minutes', origin: 'India' } },
+      3: { id: 3, name: 'Stainless Steel Set', price: 2499, category: 'utensils', image: 'images/Stainless Steel Set.jpg', rating: 4.9, reviews: 320, description: 'Premium 12-piece stainless steel cookware set. Includes pots, pans, and lids. Durable and long-lasting.', colors: ['Silver', 'Grey'], features: ['12-piece complete set', 'Premium stainless steel', 'Heat-resistant handles', 'Induction compatible', 'Lifetime warranty'], specs: { pieces: '12', material: 'Stainless Steel', weight: '4.5kg', compatibility: 'All stovetops', origin: 'India' } },
+      4: { id: 4, name: 'Ceramic Dinner Plates', price: 1799, category: 'dinnerware', image: 'images/Dinnerware.jpg', rating: 4.7, reviews: 156, description: 'Beautiful ceramic dinner plates set. Microwave and dishwasher safe. Modern design.', colors: ['White', 'Cream', 'Blue'], features: ['Ceramic material', 'Microwave safe', 'Dishwasher safe', 'Modern design', 'Food-grade'], specs: { pieces: '6', material: 'Ceramic', diameter: '10.5 inch', origin: 'India' } },
+      5: { id: 5, name: 'Blender Pro', price: 3499, category: 'appliances', image: 'images/Appliances.jpg', rating: 4.5, reviews: 234, description: 'Powerful 1000W smoothie blender with 6 preset programs. Perfect for smoothies, soups, and more.', colors: ['Black', 'White', 'Red'], features: ['1000W powerful motor', '6 preset programs', 'Glass jar (1.5L)', 'Pulse function', '2-year warranty'], specs: { power: '1000W', capacity: '1.5L', speeds: '6', material: 'Glass Jar', origin: 'India' } },
+      6: { id: 6, name: 'Cast Iron Skillet', price: 2199, category: 'cookware', image: 'images/Cast Iron Skillet.jpg', rating: 4.9, reviews: 287, description: 'Traditional cast iron skillet. Perfect for frying, baking, and slow cooking. Pre-seasoned.', colors: ['Black'], features: ['Pre-seasoned', 'Oven-safe', 'Gas stovetop compatible', 'Lifetime durability', 'Traditional cooking'], specs: { size: '10 inch', weight: '2.1kg', material: 'Cast Iron', origin: 'India' } },
+      7: { id: 7, name: 'Pressure Cooker', price: 2999, category: 'cookware', image: 'images/Pressure Cooker.jpg', rating: 4.7, reviews: 210, description: 'High-quality stainless steel pressure cooker. 3-liter capacity with safety features.', colors: ['Silver', 'Gold'], features: ['Stainless steel body', 'Safety valves', '3-liter capacity', 'Induction compatible', 'Lifetime warranty'], specs: { capacity: '3L', material: 'Stainless Steel', weight: '2.3kg', whistles: '5', origin: 'India' } },
+      8: { id: 8, name: 'Mixing Bowls Set', price: 1499, category: 'utensils', image: 'images/Mixing Bowls Set.jpg', rating: 4.8, reviews: 178, description: 'Set of 5 nesting mixing bowls. Durable stainless steel with measurements.', colors: ['Silver', 'Black'], features: ['5-piece set', 'Nesting design', 'Measurement marks', 'Stainless steel', 'Easy storage'], specs: { pieces: '5', material: 'Stainless Steel', sizes: 'Multiple', weight: '1.2kg', origin: 'India' } },
+      9: { id: 9, name: 'Slice Toaster', price: 1999, category: 'appliances', image: 'images/Slice toaster.jpg', rating: 4.6, reviews: 145, description: '2-slice toaster with 6 browning settings. Perfect for breakfast.', colors: ['Silver', 'Black', 'White'], features: ['6 browning levels', 'Bagel setting', 'Defrost button', 'Crumb tray', '1-year warranty'], specs: { slots: '2', power: '850W', width: '8 inch', material: 'Stainless Steel', origin: 'India' } },
+      10: { id: 10, name: 'Glassware Set', price: 1599, category: 'dinnerware', image: 'images/glass.jpg', rating: 4.7, reviews: 134, description: 'Set of 6 premium drinking glasses. Durable and elegant.', colors: ['Clear', 'Amber'], features: ['6-piece set', 'Durable glass', 'Modern design', 'Dishwasher safe', 'Food-grade'], specs: { pieces: '6', material: 'Glass', capacity: '250ml each', origin: 'India' } },
+      11: { id: 11, name: 'Knife Set', price: 2299, category: 'utensils', image: 'images/Knife Set.jpg', rating: 4.9, reviews: 267, description: 'Premium 6-piece kitchen knife set. Stainless steel blades with wooden handles.', colors: ['Brown', 'Black'], features: ['6 different knife types', 'Stainless steel blades', 'Wooden handles', 'Sharp edges', 'Lifetime warranty'], specs: { pieces: '6', material: 'Stainless Steel + Wood', weight: '1.8kg', bladeLength: 'Varies', origin: 'India' } },
+      12: { id: 12, name: 'Porcelain Dinnerware', price: 3999, category: 'dinnerware', image: 'images/porcelain.jpg', rating: 4.5, reviews: 98, description: 'Premium 12-piece porcelain dinnerware set. Elegant and durable.', colors: ['White', 'Ivory', 'Gold Trim'], features: ['12-piece set', 'Fine porcelain', 'Elegant design', 'Microwave safe', 'Dishwasher safe'], specs: { pieces: '12', material: 'Porcelain', design: 'Modern', weight: '3.2kg', origin: 'India' } }
+    };
+
+    const colorMap = {
+      'Black': '#000000',
+      'White': '#FFFFFF',
+      'Red': '#FF4757',
+      'Silver': '#C0C0C0',
+      'Gold': '#FFD700',
+      'Grey': '#808080',
+      'Cream': '#FFFDD0',
+      'Blue': '#0066CC',
+      'Brown': '#8B4513',
+      'Amber': '#FFBF00',
+      'Ivory': '#FFFFF0',
+      'Gold Trim': '#D4AF37'
+    };
+
+    function getProductFromURL() {
+      const params = new URLSearchParams(window.location.search);
+      return parseInt(params.get('id')) || 1;
+    }
+
+    function renderProductDetails() {
+      const productId = getProductFromURL();
+      const product = productDatabase[productId];
+
+      if (!product) {
+        document.getElementById('productContainer').innerHTML = '<p style="text-align: center; font-size: 1.5rem;">Product not found</p>';
+        return;
+      }
+
+      document.title = `${product.name} - DailyCook`;
+
+      const colorSelectionHTML = product.colors ? `
+        <div style="margin: 2rem 0;">
+          <h3 style="margin-bottom: 1rem; color: var(--primary);">Select Color:</h3>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            ${product.colors.map((color, idx) => `
+              <button class="color-btn" data-color="${color}" style="
+                width: 50px;
+                height: 50px;
+                border: 3px solid #e0e0e0;
+                border-radius: 50%;
+                background-color: ${colorMap[color] || '#CCCCCC'};
+                cursor: pointer;
+                transition: all 0.3s;
+                font-size: 0.75rem;
+                color: ${['White', 'Cream', 'Ivory', 'Amber'].includes(color) ? '#000' : '#fff'};
+                font-weight: bold;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                ${idx === 0 ? 'border-color: var(--accent); border-width: 4px;' : ''}
+              " onclick="selectColor(this, '${color}')">
+                ${color.length > 4 ? color.substring(0, 3) + '.' : color}
+              </button>
+            `).join('')}
+          </div>
+          <p style="margin-top: 0.5rem; color: #666;">Selected: <span id="selectedColor">${product.colors[0]}</span></p>
+        </div>
+      ` : '';
+
+      const productHTML = `
+        <div class="product-image-large" style="background-image: url('${product.image}'); background-size: cover; background-position: center;"></div>
+        <div class="product-info">
+          <h1>${product.name}</h1>
+          <div class="product-price-large">₹${product.price.toLocaleString()}</div>
+          <div class="rating" style="font-size: 1.2rem;">
+            ${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5-Math.floor(product.rating))} (${product.rating}) - ${product.reviews} reviews
+          </div>
+          
+          <p style="margin: 2rem 0; font-size: 1.1rem; color: #666;">
+            ${product.description}
+          </p>
+
+          ${colorSelectionHTML}
+
+          <div class="quantity-selector">
+            <button class="quantity-btn" data-action="decrease">-</button>
+            <input type="number" class="quantity-input" value="1" min="1">
+            <button class="quantity-btn" data-action="increase">+</button>
+          </div>
+
+          <button class="btn" style="font-size: 1.2rem; padding: 1.25rem 3rem; margin-right: 1rem;" 
+                  onclick="addToCart({id:${product.id},name:'${product.name}',price:${product.price},image:'${product.image}',color:document.getElementById('selectedColor').textContent})">
+            Add to Cart
+          </button>
+          <button class="btn" style="background: #6c757d; font-size: 1.1rem; padding: 1.25rem 2rem;">
+            Add to Wishlist ❤️
+          </button>
+        </div>
+      `;
+
+      document.getElementById('productContainer').innerHTML = productHTML;
+
+      const descriptionHTML = `
+        <h2 style="font-size: 2rem; margin-bottom: 2rem; text-align: center;">Product Details</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+          <div>
+            <h3 style="color: var(--accent); margin-bottom: 1rem;">✨ Key Features</h3>
+            <ul style="line-height: 2;">
+              ${product.features.map(f => `<li>${f}</li>`).join('')}
+            </ul>
+          </div>
+          <div>
+            <h3 style="color: var(--accent); margin-bottom: 1rem;">📦 Specifications</h3>
+            <ul style="line-height: 2;">
+              ${Object.entries(product.specs).map(([key, value]) => `<li><strong>${key.charAt(0).toUpperCase() + key.slice(1)}:</strong> ${value}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('productDescriptionContainer').innerHTML = descriptionHTML;
+
+      // Initialize quantity selector
+      initQuantitySelector();
+    }
+
+    function selectColor(btn, color) {
+      // Remove previous selection
+      document.querySelectorAll('.color-btn').forEach(b => {
+        b.style.borderWidth = '3px';
+        b.style.borderColor = '#e0e0e0';
+      });
+      // Add new selection
+      btn.style.borderWidth = '4px';
+      btn.style.borderColor = 'var(--accent)';
+      document.getElementById('selectedColor').textContent = color;
+    }
+
+    document.addEventListener('DOMContentLoaded', renderProductDetails);
+  </script>
+</body>
+</html>

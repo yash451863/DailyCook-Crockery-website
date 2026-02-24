@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - DailyCook</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header (same as index.html) -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+           <li class="dropdown">
+  <a href="shop.html">Shop</a>
+
+  <div class="submenu mega-menu">
+    <div class="mega-column">
+      <h3>Bestseller</h3>
+      <a href="#">4 Slice toaster</a>
+      <a href="#">Air fryer</a>
+      <a href="#">Automatic toaster</a>
+      <a href="#">Covered casserole</a>
+      <a href="#">Food processor</a>
+      <a href="#">Speed blender</a>
+    </div>
+
+    <div class="mega-column">
+        <h3>Feature product</h3>
+      <a href="#">Artisan stand mixer</a>
+      <a href="#">Bowl stand mixer</a>
+      <a href="#">Electric kettle</a>
+      <a href="#">Slice toaster</a>
+      <a href="#">Speed hand mixer</a>
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-18.jpg?v=1723095137" class="imghover" width="180"></a>
+      <p>Precision in every flavor</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+
+    <div class="mega-column">
+     <a href="#"> <img src="https://qx-knifo-demostore.myshopify.com/cdn/shop/collections/Untitled-17.jpg?v=1723095102" class="imghover" width="180"></a>
+      <p>Excellence in every dish</p>
+      <!-- <button class="btn">Shop now</button> -->
+    </div>
+  </div>
+</li>
+            <li><a href="Collection.html">Collection</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="dropdown">
+              <a href="#">Pages</a>
+              <div class="submenu simple-menu">
+                <a href="about.html">About us</a>
+                <a href="contact.html">Contact us</a>
+                <a href="#">Faqs</a>
+                <a href="#">Return policy</a>
+                <a href="#">Privacy policy</a>
+                <a href="#">Payment policy</a>
+                <a href="#">Terms & condition</a>
+              </div>
+            </li>
+            
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+        <div class="search-cart">
+          <input type="text" class="search-box" placeholder="Search products...">
+          <div class="cart-icon" onclick="window.location.href='cart.html'">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Hero Banner -->
+  <section class="hero" style="background-image: url('https://creative-ishi.myshopify.com/cdn/shop/files/1_1_1.png?v=1681212180'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Premium Kitchenware & Appliances</h1>
+          <p>Discover high-quality cookware, appliances, and utensils for your modern kitchen</p>
+          <a href="shop.html" class="btn">Shop Now <span class="circle">›</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <div class="container" style="padding: 2rem 0;">
+    <!-- Filters -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="cookware">Cookware</button>
+      <button class="filter-btn" data-filter="appliances">Appliances</button>
+      <button class="filter-btn" data-filter="utensils">Utensils</button>
+      <button class="filter-btn" data-filter="dinnerware">Dinnerware</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="shop-products">
+      <!-- Products populated by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Footer (same as index.html) -->
+  
+    <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="logo"><img src="images/logo.png" alt="DailyCook logo"></a>
+          <p>Premium kitchenware and appliances for modern homes. Quality you can trust.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-section">
+          <h3>Customer Care</h3>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Warranty</a>
+          <a href="#">FAQ</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>📞 +91 80786 80786</p>
+          <p>📧 hello@dailycook.com</p>
+          <p>📍 Beawar, Rajasthan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="https://facebook.com" title="Facebook" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" title="Instagram" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" title="Twitter" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://linkedin.com" title="LinkedIn" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2026 DailyCook. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    // Shop page specific script
+    const shopProducts = [
+      { id: 1, name: 'Non-Stick Frying Pan', price: 1299, category: 'cookware', image: 'images/Frying Pan.jpg', rating: 4.8 },
+      { id: 2, name: 'Electric Kettle', price: 1899, category: 'appliances', image: 'images/Electric Kettle.jpg', rating: 4.6 },
+      { id: 3, name: 'Stainless Steel Set', price: 2499, category: 'utensils', image: 'images/Stainless Steel Set.jpg', rating: 4.9 },
+      { id: 4, name: 'Ceramic Dinner Plates', price: 1799, category: 'dinnerware', image: 'images/Dinnerware.jpg', rating: 4.7 },
+      { id: 5, name: 'Blender Pro', price: 3499, category: 'appliances', image: 'images/Appliances.jpg', rating: 4.5 },
+      { id: 6, name: 'Cast Iron Skillet', price: 2199, category: 'cookware', image: 'images/Cast Iron Skillet.jpg', rating: 4.9 },
+      { id: 7, name: 'Pressure Cooker', price: 2999, category: 'cookware', image: 'images/Pressure Cooker.jpg', rating: 4.7 },
+      { id: 8, name: 'Mixing Bowls Set', price: 1499, category: 'utensils', image: 'images/Mixing Bowls Set.jpg', rating: 4.8 },
+      { id: 9, name: 'Slice Toaster', price: 1999, category: 'appliances', image: 'images/Slice toaster.jpg', rating: 4.6 },
+      { id: 10, name: 'Glassware Set', price: 1599, category: 'dinnerware', image: 'images/glass.jpg', rating: 4.7 },
+      { id: 11, name: 'Knife Set', price: 2299, category: 'utensils', image: 'images/Knife Set.jpg', rating: 4.9 },
+      { id: 12, name: 'Porcelain', price: 3999, category: 'dinnerware', image: 'images/porcelain.jpg', rating: 4.5 }
+    ];
+
+    function renderShopProducts(filter = 'all') {
+      const container = document.getElementById('shop-products');
+      const filteredProducts = filter === 'all' ? shopProducts : shopProducts.filter(p => p.category === filter);
+      
+      container.innerHTML = filteredProducts.map(product => `
+        <div class="product-card" onclick="window.location.href='product.html?id=${product.id}'">
+          <div class="card-image"><img src="${product.image}" alt="${product.name}" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div class="card-content">
+            <h3 class="card-title">${product.name}</h3>
+            <div class="card-price">₹${product.price.toLocaleString()}</div>
+            <div class="rating">${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5-Math.floor(product.rating))} (${product.rating})</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function getEmoji(category) {
+      const emojis = {
+        cookware: '🍳',
+        appliances: '🔌',
+        utensils: '🥄',
+        dinnerware: '🍽️'
+      };
+      return emojis[category] || '🛒';
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      // Load products
+      renderShopProducts();
+      
+      // Filter functionality
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+          renderShopProducts(this.dataset.filter);
+        });
+      });
+    });
+
+    
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
